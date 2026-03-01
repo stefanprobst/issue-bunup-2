@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# logs
+*.log
+
+# package build artefacts
+dist/
+
+# caches
+*.tsbuildinfo

@@ -1,0 +1,22 @@
+{
+  "name": "@repo/db",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./dist/index.js",
+    "./relations": "./dist/relations.js",
+    "./schema": "./dist/schema.js"
+  },
+  "scripts": {
+    "build": "bunup --dts.infer-types --dts.tsgo --target bun ./lib/index.ts ./lib/relations.ts ./lib/schema.ts",
+    "dev": "bunup --dts.infer-types --dts.tsgo --target bun --watch ./lib/index.ts ./lib/relations.ts ./lib/schema.ts",
+    "types:check": "tsgo --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "@typescript/native-preview": "catalog:",
+    "bunup": "catalog:"
+  }
+}

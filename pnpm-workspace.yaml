@@ -1,0 +1,16 @@
+packages:
+  - ./apps/*
+  - ./packages/*
+
+catalog:
+  "@types/bun": ^1.3.9
+  "@typescript/native-preview": latest
+  bunup: ^0.16.31
+
+catalogMode: strict
+
+cleanupUnusedCatalogs: true
+
+shellEmulator: true
+
+strictDepBuilds: true
